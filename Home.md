@@ -1,6 +1,6 @@
 DeepWhales 사람들이 Git 과 GitHub 를 익히는데 필요한 정보들을 정리한 위키입니다.
 
-# Git 명령어
+# [[Git 명령어]]
 
 * [git branch](https://github.com/DeepWhales/Git/wiki/git-branch)
 
